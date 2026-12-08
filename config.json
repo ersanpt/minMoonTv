@@ -1,6 +1,6 @@
 {
   "site_name": "MoonTV（edgeOne)",
-  "homepage_password": "abc236",
+  "homepage_password": "abc123",
   "douban_proxy": "https://ciao-cors.is-an.org/",
   "image_proxy": "https://douban-img.cmliussss.workers.dev",
   "cache_time": 7200,
